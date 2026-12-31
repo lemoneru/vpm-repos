@@ -718,6 +718,28 @@
           "changelogUrl": "https://lemoneru.github.io/abf-docs/changelog",
           "url": "https://github.com/lemoneru/vpm-repos/releases/download/com.lemoneru.avatar-blink-fix-3.1.0/com.lemoneru.avatar-blink-fix-3.1.0.zip",
           "zipSHA256": "0ecfbe5d49fb27ed8fc61f72f4720cbd709da1ecd1ddcb8c34a46862cba49268"
+        },
+        "3.1.1": {
+          "name": "com.lemoneru.avatar-blink-fix",
+          "displayName": "Avatar Blink Fix",
+          "version": "3.1.1",
+          "unity": "2022.3",
+          "description": "改変で壊れたまばたきを数クリックで修正するVRChatアバター向けツール。NDMF対応の非破壊修正とベイク修正の両方に対応。",
+          "author": {
+            "name": "LEMONERU",
+            "url": "https://lemoneru.booth.pm/"
+          },
+          "vpmDependencies": {
+            "com.lemoneru.avatar-blink-fix.presets": ">=1.1.0",
+            "nadena.dev.ndmf": ">=1.3.0"
+          },
+          "dependencies": {
+            "com.unity.nuget.newtonsoft-json": "3.2.1"
+          },
+          "documentationUrl": "https://lemoneru.github.io/abf-docs/",
+          "changelogUrl": "https://lemoneru.github.io/abf-docs/changelog",
+          "url": "https://github.com/lemoneru/vpm-repos/releases/download/com.lemoneru.avatar-blink-fix-3.1.1/com.lemoneru.avatar-blink-fix-3.1.1.zip",
+          "zipSHA256": "106126f837b9864456281c30148e6d7a6f71f3461dcf7a09cd9118295bb9774b"
         }
       }
     },
