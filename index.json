@@ -884,6 +884,20 @@
           "documentationUrl": "https://lemoneru.github.io/abf-docs/",
           "url": "https://github.com/lemoneru/vpm-repos/releases/download/com.lemoneru.avatar-blink-fix.presets-1.1.6/com.lemoneru.avatar-blink-fix.presets-1.1.6.zip",
           "zipSHA256": "fcec5bc6867ffe73f6c16c22cccee2018fb301e028e30fc6cd010519e65e7bca"
+        },
+        "1.1.7": {
+          "name": "com.lemoneru.avatar-blink-fix.presets",
+          "displayName": "Avatar Blink Fix Presets",
+          "version": "1.1.7",
+          "unity": "2022.3",
+          "description": "Avatar Blink Fix のアバター別 Auto Fix プリセット集。Avatar Blink Fix 本体と一緒に入ります。",
+          "author": {
+            "name": "LEMONERU",
+            "url": "https://lemoneru.booth.pm/"
+          },
+          "documentationUrl": "https://lemoneru.github.io/abf-docs/",
+          "url": "https://github.com/lemoneru/vpm-repos/releases/download/com.lemoneru.avatar-blink-fix.presets-1.1.7/com.lemoneru.avatar-blink-fix.presets-1.1.7.zip",
+          "zipSHA256": "55f1570ae4cb8704f6dba76636a951727332cfa6c8a4e97687ae8aebdce934f2"
         }
       }
     }
